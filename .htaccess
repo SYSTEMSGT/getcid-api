@@ -1,0 +1,10 @@
+# Este archivo .htaccess va DENTRO de la carpeta getcid-api
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Reescritura interna dentro de getcid-api
+    RewriteRule ^webapi/getcid/?$ getcid.php [QSA,L]
+    RewriteRule ^webapi/pidms/?$ pidms.php [QSA,L]
+    RewriteRule ^getcid/?$ getcid.php [QSA,L]
+    RewriteRule ^pidms/?$ pidms.php [QSA,L]
+</IfModule>
